@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmanuel's Coding Portfolio</title>
+    <!-- link to custom css -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">Emmanuel’s Portfolio 2</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li> 
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#">Home</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="images/Digital marketing agency akure.JPG" alt="Student">
+        <h1>Hello, I’m <strong>Emmanuel Adesuyi</strong></h1>
+        <p>
+            I’m a Secondary School student learning how to code.
+            I enjoy making games, fun projects, and apps with HTML, CSS, and JavaScript.
+            My dream is to become a creative software developer one day.
+        </p>
+        <button onclick="sayHello()">Let’s Connect!</button>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <h2>My Education</h2>
+        <div class="timeline">
+            <div class="container left">
+                <div class="content">
+                    <h3>Primary School</h3>
+                    <p>I studied in Primary 1-6 where I loved Mathematics and Science.</p>
+                </div>
+            </div>
+            <div class="container right">
+                <div class="content">
+                    <h3>Secondary School</h3>
+                    <p>Now I’m in Junior Secondary where I’ve started learning Coding and Digital Skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2>My Projects</h2>
+        <div class="project-list">
+            <div class="project-card">
+                <img src="images/About Us.JPG" alt="Project 1">
+                <div class="info">
+                    <h3>Science Website</h3>
+                    <p>A website I built about the solar system using HTML and CSS.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/We-Are-Creative.JPG" alt="Project 2">
+                <div class="info">
+                    <h3>My Game</h3>
+                    <p>A fun game named ULTRA CRAFT,built with JavaScript to test knowledge on countries and capitals.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/vehicle-3196981_1280.JPG" alt="Project 3">
+                <div class="info">
+                    <h3>Art Gallery</h3>
+                    <p>A small online gallery where I display my drawings and designs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>My summer Holiday coding Journey ❤️ at SABI PROGRAMMERS| &copy; 2025</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
